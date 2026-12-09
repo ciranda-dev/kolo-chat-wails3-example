@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/ciranda-dev/kolo-chat-wails3-example/releases">Download</a> · <a href="docs/how-it-works.md">Docs</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
-<p align="center"><a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-beta-orange" alt="status: beta"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="license: Apache-2.0"></a> <a href="go.mod"><img src="https://img.shields.io/badge/go-1.26%2B-00ADD8" alt="go: 1.26+"></a> <a href="go.mod"><img src="https://img.shields.io/badge/wails-3-DF0000" alt="wails: 3"></a> <a href="#platforms"><img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey" alt="platforms: macOS | Windows | Linux"></a></p>
+<p align="center"><a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-beta-orange" alt="status: beta"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue" alt="license: MIT OR Apache-2.0"></a> <a href="go.mod"><img src="https://img.shields.io/badge/go-1.26%2B-00ADD8" alt="go: 1.26+"></a> <a href="go.mod"><img src="https://img.shields.io/badge/wails-3-DF0000" alt="wails: 3"></a> <a href="#platforms"><img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey" alt="platforms: macOS | Windows | Linux"></a></p>
 
 ![The chat window with the list of rooms, a room with a few messages and the member buttons (sample data)](docs/img/chat.png)
 
@@ -281,4 +281,4 @@ frontend/src/App.jsx    the main window (React); frontend/notch.html is the notc
 - [Try it on one or two computers](docs/try-it.md), [configuration](docs/configuration.md), [troubleshooting](docs/troubleshooting.md)
 - [Notch and tray](docs/notch-and-tray.md), [security](docs/security.md)
 - [Go API and events](docs/api.md), [build and test](docs/build-and-test.md)
-- [Changelog](CHANGELOG.md), [security policy](SECURITY.md), [license](LICENSE) (Apache-2.0)
+- [Changelog](CHANGELOG.md), [security policy](SECURITY.md), license: [Apache-2.0](LICENSE) or [MIT](LICENSE-MIT), at your option
